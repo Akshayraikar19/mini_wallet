@@ -19,7 +19,7 @@ A simple internal wallet system where users can:
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-link>
+git clone (https://github.com/Akshayraikar19/mini_wallet)
 cd mini-wallet/backend
 Install dependencies:
 
